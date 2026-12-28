@@ -1,5 +1,5 @@
 # 💫 About Me:
-# Hey, I'm RAHUL👋<br><br>I write code for screens and for machines.<br>From web apps to robots, I love building things that actually work.<br><br>### About me<br>- Currently building: **[Line follower / Robotic arm / Drone]**<br>- Learning: **[ROS 2 / Computer Vision / Control Systems]**<br>- Looking to collaborate on: **robotics & automation projects**<br>- Motto: *Build. Test. Break. Improve.*<br><br>### Connect with me<br>rahulroy64984@gmail.com<br><br>---<br>*Feel free to explore my repositories and say hi!*
+# Hey, I'm RAHUL (RAUTIXX)👋<br><br>I write code for screens and for machines.<br>From web apps to robots, I love building things that actually work.<br><br>### About me<br>- Currently building: **[Line follower / Robotic arm / Drone]**<br>- Learning: **[ROS 2 / Computer Vision / Control Systems]**<br>- Looking to collaborate on: **robotics & automation projects**<br>- Motto: *Build. Test. Break. Improve.*<br><br>### Connect with me<br>rahulroy64984@gmail.com<br><br>---<br>*Feel free to explore my repositories and say hi!*
 
 
 ## 🌐 Socials:
